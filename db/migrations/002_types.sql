@@ -1,0 +1,1 @@
+CREATE TYPE shop_role AS ENUM ('OWNER', 'EMPLOYEE');
